@@ -5,7 +5,7 @@ const app = createApp();
 
 if (!process.env.VERCEL) {
   app.listen(env.port, () => {
-    console.log(`Cream & Crumbs API listening on http://localhost:${env.port}`);
+    console.log(`Cream & Crumbs running on http://localhost:${env.port}`);
   });
 }
 
